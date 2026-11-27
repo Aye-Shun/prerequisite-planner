@@ -1,0 +1,7 @@
+Term 1
+  APP201: Data Structures
+  APP202: Data Management
+Term 2
+  MTH101: Discrete Patterns
+Term 3
+  APP301: Small Application Project

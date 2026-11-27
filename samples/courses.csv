@@ -1,0 +1,7 @@
+id,title,prerequisites
+APP101,Programming Basics,
+MTH101,Discrete Patterns,
+APP201,Data Structures,APP101
+APP202,Data Management,APP101
+APP301,Small Application Project,APP201;APP202;MTH101
+ART101,Color Studies,
